@@ -1,0 +1,12 @@
+{
+	"type": "function",
+	"function": {
+		"name" : "fetch_data",
+		"description": "Fetches data from the API of the project. The URI of the API are `localhost:9090/`.",
+		"parameters" : {
+			"type" : "object",
+			"properties" : {},
+			"required": []
+		}
+	}
+}
